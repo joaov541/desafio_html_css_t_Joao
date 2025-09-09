@@ -1,0 +1,86 @@
+main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #673AB7;
+
+}
+
+header>h1 {
+    display: flex;
+    justify-content: center;
+    font-family: "Shadows Into Light", cursive;
+    color:#673AB7
+    
+
+}
+
+main>div {
+    background-color: rgb(255, 255, 255);
+    width: 648px;
+    height: 478px;
+    border-radius: 10px;
+}
+
+.calc-form {
+    display: flex;
+    flex-direction: column;
+   display: flex;
+   justify-content: center;
+    gap: 34px;
+    padding: 3%;
+
+}
+
+
+
+.calc-form > ::placeholder{
+    font-family: "Shadows Into Light", cursive ;
+}
+
+.numeros {
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+    font-family: "Shadows Into Light", cursive;
+}
+
+.primeiro-numero {
+    height: 40px;
+    border-radius: 10px;
+    background-color: white;
+    border-color: #9575CD;
+    border-width: 3px;
+}
+
+.segundo-numero {
+    height: 40px;
+    border-radius: 10px;
+    background-color: white;
+    border-color: #9575CD;
+    border-width: 3px;
+
+}
+
+select {
+    height: 46px;
+    border-radius: 10px;
+    border-color: #9575CD;
+    border-width: 3px;
+    font-family: "Shadows Into Light", cursive;
+    font-size: larger;
+
+}
+
+.botao-calc{
+    
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color:#673AB7 ;
+    color: white;
+
+}
